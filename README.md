@@ -1,16 +1,136 @@
-# React + Vite
+# 🚀 BuildTogether
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> Find Ideas. Find Teammates. Build Together.
 
-Currently, two official plugins are available:
+BuildTogether is a full-stack collaboration platform designed to help students, developers, designers, researchers, and founders connect, form teams, and transform ideas into real-world projects.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🏆 Achievement
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🥇 Top 10 Finalist (9th Position)
 
-## Expanding the ESLint configuration
+Hack-n-Tech Hackathon 2026
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Problem
+
+Many brilliant ideas never become reality because people struggle to find the right teammates.
+
+Developers need designers.
+
+Designers need developers.
+
+Researchers need engineers.
+
+Founders need co-founders.
+
+BuildTogether solves this problem.
+
+---
+
+## Solution
+
+BuildTogether provides one platform where users can
+
+- Share Ideas
+- Discover Projects
+- Find Builders
+- Build Teams
+- Collaborate
+
+---
+
+## Features
+
+- Secure Authentication
+- Google OAuth
+- JWT Authorization
+- Role Based Access
+- Idea Marketplace
+- Builder Profiles
+- Interest Requests
+- Smart Search
+- Dashboard
+- Responsive Design
+
+---
+
+## Tech Stack
+
+### Frontend
+
+- React.js
+- Vite
+- Tailwind CSS
+- React Router
+
+### Backend
+
+- Node.js
+- Express.js
+
+### Database
+
+- MongoDB Atlas
+
+### Authentication
+
+- JWT
+- Google OAuth
+
+---
+
+## Project Structure
+
+frontend/
+
+backend/
+
+database/
+
+docs/
+
+screenshots/
+
+---
+
+## Installation
+
+```bash
+git clone https://github.com/yourusername/BuildTogether.git
+
+cd BuildTogether
+
+npm install
+
+npm run dev
+```
+
+---
+
+## Future Scope
+
+- AI Team Matching
+- Co-Founder Discovery
+- Real-Time Chat
+- Task Management
+- Startup Incubator Integration
+- Mentor Matching
+- Investor Connect
+
+---
+
+## Team
+
+- Raushan Kumar — Full Stack Developer
+- Om Dubey — Frontend & UI/UX
+- Arjeet Kumar — Backend & DevOps
+- Hari Narayan Kumar — App Design
+
+---
+
+## License
+
+MIT License
